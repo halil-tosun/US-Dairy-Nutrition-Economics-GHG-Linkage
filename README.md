@@ -153,16 +153,29 @@ for provenance, access details, and their own terms of use.
 ## Contact
 
 **Halil Tosun**
+
 Department of Animal Science, School of Agricultural and Food Sciences,
 ADA University, Baku, Azerbaijan
+
 ORCID: https://orcid.org/0000-0001-5117-0390
+
 Email: halilibrahimtosun@gmail.com
 
 **David P. Casper**
-Casper's Calf Ranch, LLC, Freeport, IL, USA; Department of Animal
+
+Casper's Calf Ranch, LLC, Freeport, IL, USA; 
+
+Department of Animal
 Sciences, North Carolina A&T State University, Greensboro, NC, USA
+
 ORCID: https://orcid.org/0000-0002-0666-8808
 
-**Zenodo DOI:** [DOI will be added once assigned upon archival release]
+## DOI
+
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.21634124
+
+The manuscript's own DOI (once published) will be added to this file and to the citation metadata files at that time.
+
+## Version
 
 **Version:** 1.0.0
