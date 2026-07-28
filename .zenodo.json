@@ -1,0 +1,33 @@
+{
+  "title": "Reproducibility Package: Regional Linkage Between U.S. Dairy Nutrition, Farm Economics, and Greenhouse Gas Emission Intensity",
+  "description": "<p>Complete reproducibility package for a study linking regionally resolved, diet-based greenhouse gas emission metrics with regional U.S. dairy farm economic indicators. Includes:</p><ul><li>Python source code reproducing all correlation analyses, sensitivity analyses, tables, and figures for nine matched U.S. dairy production regions (2020);</li><li>The final merged regional analytical dataset and the state-to-region crosswalk used to construct it;</li><li>Full documentation (codebook, data description with variable-level provenance, reproducibility checklist, and a step-by-step replication guide).</li></ul><p>The study evaluates associations between regional dry matter intake, dietary fiber (neutral detergent fiber, acid detergent fiber, and derived hemicellulose) concentration, and greenhouse gas emission intensity on one hand, and regional farm economic indicators (feed cost, operating cost, herd scale, and per-cow production value) on the other, using nonparametric rank correlation, bootstrap confidence intervals, and leave-one-out sensitivity analysis.</p><p>This package is organized around the study itself rather than any single journal submission, so that it remains valid regardless of the eventual publication venue or manuscript title.</p>",
+  "creators": [
+    {
+      "name": "Tosun, Halil",
+      "affiliation": "ADA University, School of Agricultural and Food Sciences, Department of Animal Science, Baku, Azerbaijan",
+      "orcid": "0000-0001-5117-0390"
+    },
+    {
+      "name": "Casper, David P.",
+      "affiliation": "Casper's Calf Ranch, LLC, Freeport, IL, USA; Department of Animal Sciences, North Carolina A&T State University, Greensboro, NC, USA",
+      "orcid": "0000-0002-0666-8808"
+    }
+  ],
+  "keywords": [
+    "dry matter intake",
+    "neutral detergent fiber",
+    "hemicellulose",
+    "enteric methane",
+    "dairy economics",
+    "greenhouse gas emission intensity",
+    "regional analysis",
+    "reproducibility",
+    "open science"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Underlying economic and environmental source data originate from publicly available third-party sources documented in full in docs/DATA_DESCRIPTION.md. Code and derived/processed data in this repository are released under the MIT License.",
+  "version": "1.0.0"
+}
