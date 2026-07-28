@@ -1,0 +1,10 @@
+region,feed_cost_usd_per_cwt,operating_cost_usd_per_cwt,gross_value_prod_usd_per_cwt,output_per_cow_usd,herd_size_1000cows,arms_milk_cows,fpcm_kg_per_cow_day,dmi_kg_per_day,ndf_pct_dm,adf_pct_dm,emission_intensity_kg_co2e_per_kg_fpcm
+Great Lakes,11.63,15.58,20.58,20638.42,867,576,30.80,24.10,34.00,20.7,1.31
+Intermountain,11.26,14.19,20.40,20120.00,958,570,31.20,24.70,32.70,21.3,1.17
+Mid-Atlantic,11.60,15.48,20.94,19377.02,256,454,24.90,21.60,37.20,22.7,1.45
+Mississippi Valley,11.15,14.22,20.02,16661.00,102,99,17.80,20.00,35.30,20.9,1.88
+New England,12.64,17.01,23.22,17618.89,190,279,27.00,22.30,35.90,21.6,1.32
+Northeast,10.86,14.89,20.07,20399.69,1113,221,28.50,23.30,33.90,21.1,1.39
+Pacific Northwest,11.02,13.70,21.60,21174.92,406,1387,29.70,23.90,32.20,20.8,1.23
+Upper Midwest,9.10,12.66,21.68,23180.10,2008,554,30.20,23.80,32.90,20.3,1.25
+West,9.50,11.95,21.17,21288.00,1755,1561,29.90,24.80,32.60,20.6,1.32

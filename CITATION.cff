@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Reproducibility Package: Regional Linkage Between U.S. Dairy Nutrition, Farm Economics, and Greenhouse Gas Emission Intensity"
+message: "If you use this reproducibility package, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Tosun"
+    given-names: "Halil"
+    orcid: "https://orcid.org/0000-0001-5117-0390"
+    affiliation: "ADA University, School of Agricultural and Food Sciences, Department of Animal Science, Baku, Azerbaijan"
+  - family-names: "Casper"
+    given-names: "David P."
+    orcid: "https://orcid.org/0000-0002-0666-8808"
+    affiliation: "Casper's Calf Ranch, LLC, Freeport, IL, USA; Department of Animal Sciences, North Carolina A&T State University, Greensboro, NC, USA"
+email: "halilibrahimtosun@gmail.com"
+repository-code: "[DOI will be added once assigned upon archival release]"
+keywords:
+  - dry matter intake
+  - neutral detergent fiber
+  - hemicellulose
+  - enteric methane
+  - dairy economics
+  - greenhouse gas emission intensity
+  - regional analysis
+  - reproducibility
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-07-27"

@@ -1,0 +1,7 @@
+environmental_variable,economic_production_variable,spearman_rho,p_value,bootstrap_95_ci_lower,bootstrap_95_ci_upper
+Emission intensity,Dry matter intake (DMI),-0.72,0.029,-1.0,-0.02
+Emission intensity,Dietary NDF concentration,0.69,0.041,0.11,0.98
+Emission intensity,Dietary hemicellulose concentration (NDF - ADF),0.83,0.005,0.32,1.0
+Emission intensity,Regional herd scale,-0.65,0.057,-0.98,0.08
+Emission intensity,Per-cow gross value of production,-0.55,0.123,-0.96,0.21
+Emission intensity,Total operating cost,0.35,0.354,-0.34,0.68

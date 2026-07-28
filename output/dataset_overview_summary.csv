@@ -1,0 +1,2 @@
+n_regions,n_states,feed_cost_min,feed_cost_max,emission_intensity_min,emission_intensity_max,herd_size_min_1000cows,herd_size_max_1000cows
+9,19,9.1,12.64,1.17,1.88,102,2008

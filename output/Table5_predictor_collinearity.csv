@@ -1,0 +1,4 @@
+variable_pair,spearman_rho,p_value
+DMI vs. dietary NDF concentration,-0.77,0.016
+DMI vs. regional herd scale,0.87,0.002
+Dietary NDF concentration vs. regional herd scale,-0.7,0.036

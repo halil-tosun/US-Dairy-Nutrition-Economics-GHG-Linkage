@@ -1,0 +1,11 @@
+region_excluded,dmi_rho,dmi_p,ndf_rho,ndf_p
+"None (full sample, N=9)",-0.72,0.029,0.69,0.041
+Great Lakes,-0.78,0.023,0.71,0.05
+Intermountain,-0.71,0.05,0.68,0.062
+Mid-Atlantic,-0.6,0.117,0.6,0.117
+Mississippi Valley,-0.6,0.117,0.66,0.076
+New England,-0.69,0.058,0.74,0.037
+Northeast,-0.63,0.091,0.68,0.062
+Pacific Northwest,-0.75,0.031,0.6,0.117
+Upper Midwest,-0.75,0.031,0.63,0.091
+West,-0.9,0.002,0.81,0.015
