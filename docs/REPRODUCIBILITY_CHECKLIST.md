@@ -28,7 +28,7 @@ regions, 2020)
 | Every reported statistic independently re-verified against the manuscript prior to release | ✓ |
 | Deterministic bootstrap (fixed random seed) | ✓ |
 | Open repository planned | ✓ |
-| Zenodo DOI | Pending — will be added upon archival release |
+| Zenodo DOI | https://doi.org/10.5281/zenodo.21634124 |
 | Manuscript DOI | Pending — will be added once available |
 
 ---
