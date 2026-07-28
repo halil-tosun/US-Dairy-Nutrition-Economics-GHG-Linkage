@@ -50,6 +50,7 @@ versioning where appropriate.
   "Internal Consistency Checks").
 
 ### Notes
-The Zenodo DOI will be added once assigned upon archival release. The
-manuscript's own DOI (once published) will be added to this file and to
+Zenodo DOI: https://doi.org/10.5281/zenodo.21634124
+
+The manuscript's own DOI (once published) will be added to this file and to
 the citation metadata files at that time.
