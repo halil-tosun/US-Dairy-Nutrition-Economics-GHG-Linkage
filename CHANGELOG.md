@@ -50,7 +50,7 @@ versioning where appropriate.
   "Internal Consistency Checks").
 
 ### Notes
-Zenodo DOI: https://doi.org/10.5281/zenodo.21634124
+Zenodo DOI: https://doi.org/10.5281/zenodo.21634123
 
 The manuscript's own DOI (once published) will be added to this file and to
 the citation metadata files at that time.
